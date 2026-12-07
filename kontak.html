@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kontak dan formulir pemesanan Es Krim Gabin Bar.">
+    <title>Kontak dan Pemesanan | ES KRIM GABIN BAR</title>
+</head>
+<body>
+    <header>
+        <h1>Kontak dan Pemesanan</h1>
+        <p>Silakan isi formulir berikut untuk mengajukan pesanan.</p>
+    </header>
+
+    <nav aria-label="Navigasi utama">
+        <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="produk.html">Produk dan Harga</a></li>
+            <li><a href="kontak.html" aria-current="page">Kontak dan Pemesanan</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section aria-labelledby="form-pemesanan">
+            <h2 id="form-pemesanan">Formulir Pemesanan</h2>
+            <p>Kolom bertanda wajib harus diisi. Pastikan nomor telepon dan rincian pesanan benar.</p>
+
+            <form action="mailto:pesanan@gabinbar.example" method="post" enctype="text/plain">
+                <fieldset>
+                    <legend>Data Pemesan</legend>
+
+                    <p>
+                        <label for="nama">Nama lengkap (wajib):</label><br>
+                        <input type="text" id="nama" name="nama" autocomplete="name" required minlength="3" maxlength="60">
+                    </p>
+
+                    <p>
+                        <label for="telepon">Nomor telepon (wajib):</label><br>
+                        <input type="tel" id="telepon" name="telepon" autocomplete="tel" required pattern="[0-9+ -]{10,16}" aria-describedby="petunjuk-telepon">
+                        <small id="petunjuk-telepon">Masukkan 10–16 karakter berupa angka, spasi, tanda +, atau -.</small>
+                    </p>
+
+                    <p>
+                        <label for="email">Alamat email:</label><br>
+                        <input type="email" id="email" name="email" autocomplete="email">
+                    </p>
+
+                    <p>
+                        <label for="alamat">Alamat pengantaran:</label><br>
+                        <textarea id="alamat" name="alamat" rows="4" cols="40" required></textarea>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Detail Pesanan</legend>
+
+                    <p>
+                        <label for="rasa">Pilih rasa:</label><br>
+                        <select id="rasa" name="rasa" required>
+                            <option value="">-- Pilih rasa --</option>
+                            <option value="Vanila">Vanila</option>
+                            <option value="Cokelat">Cokelat</option>
+                            <option value="Stroberi">Stroberi</option>
+                            <option value="Mix">Mix</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="jumlah">Jumlah (buah):</label><br>
+                        <input type="number" id="jumlah" name="jumlah" min="1" max="100" value="1" required>
+                    </p>
+
+                    <p>Jenis pesanan:</p>
+                    <input type="radio" id="ambil" name="jenis_pesanan" value="Ambil sendiri" required>
+                    <label for="ambil">Ambil sendiri</label><br>
+                    <input type="radio" id="antar" name="jenis_pesanan" value="Diantar">
+                    <label for="antar">Diantar</label>
+
+                    <p>
+                        <label for="tanggal">Tanggal pesanan diinginkan:</label><br>
+                        <input type="date" id="tanggal" name="tanggal" required>
+                    </p>
+
+                    <p>
+                        <label for="catatan">Catatan tambahan:</label><br>
+                        <textarea id="catatan" name="catatan" rows="4" cols="40" placeholder="Contoh: Mohon rasa cokelat dipisahkan."></textarea>
+                    </p>
+
+                    <p>
+                        <input type="checkbox" id="persetujuan" name="persetujuan" value="Setuju" required>
+                        <label for="persetujuan">Saya sudah memeriksa data pesanan dan menyetujuinya.</label>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <button type="submit">Kirim Pesanan</button>
+                    <button type="reset">Kosongkan Formulir</button>
+                </p>
+            </form>
+            <p><strong>Catatan:</strong> Formulir ini merupakan demonstrasi HTML statis. Tombol kirim akan mencoba membuka aplikasi email pada perangkat. Pengiriman otomatis dan penyimpanan pesanan memerlukan backend atau layanan formulir.</p>
+        </section>
+
+        <section aria-labelledby="informasi-kontak">
+            <h2 id="informasi-kontak">Informasi Kontak</h2>
+            <address>
+                ES KRIM GABIN BAR<br>
+                Polewali, Sulawesi Barat<br>
+                Email: <a href="mailto:nadilaila678@gmail.com">nadilaila678@gmail.com</a><br>
+                Telepon: <a href="tel:+6289686173581">0896-8617-3581</a>
+            </address>
+            <p>Alamat, email, dan nomor telepon di atas adalah data contoh dan dapat diganti dengan data usaha yang sebenarnya.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ES KRIM GABIN BAR.</p>
+        <p><a href="index.html">Kembali ke beranda</a> | <a href="produk.html">Lihat produk</a></p>
+    </footer>
+</body>
+</html>
